@@ -1,6 +1,6 @@
 # Lista 6 — Monitoramento de Consumo de Energia (7 dias)
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Registra o consumo diário (em kWh) de uma semana inteira e mostra o total, a média,
